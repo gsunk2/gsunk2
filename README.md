@@ -26,7 +26,7 @@ class GeethaPrasanna:
     name       = "Sunkara Geetha Prasanna"
     role       = "Data Analyst | MuleSoft Developer | API Engineer"
     location   = "Connecticut, USA 🇺🇸"
-    education  = "M.S. Data Science — University of New Haven ✅ (GPA: 3.59)"
+    education  = "M.S. Data Science — University of New Haven ✅ (GPA: 3.6)"
     experience = "2 Years @ Cognizant (Fortune 500 Client: Levi Strauss & Co.)"
     certified  = ["MuleSoft Certified Developer – Level 1 (MCD L1)"]
     open_to    = "Full-time Roles | Remote / Hybrid / On-site"
@@ -35,7 +35,7 @@ class GeethaPrasanna:
         print("Thanks for visiting! Let's build something great together 🚀")
 ```
 
-- 🎓 &nbsp; Recently completed **M.S. in Data Science** at University of New Haven (GPA: 3.59)
+- 🎓 &nbsp; Recently completed **M.S. in Data Science** at University of New Haven (GPA: 3.6)
 - 💼 &nbsp; **2 years** of enterprise integration experience — built 2,000+ line DataWeave pipelines for **Levi Strauss & Co.**
 - 🧠 &nbsp; Passionate about **NLP, ML pipelines, Power BI dashboards** and cloud-native data engineering
 - 🌏 &nbsp; Moved from **India → USA** — I bring cross-cultural perspective and global work experience
